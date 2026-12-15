@@ -1,9 +1,9 @@
-![Open Engineering Presentation](../assets/hero-banner.png)
-
 # Open Engineering Presentation
 
 > We do not build presentations.
 > We assemble them.
+
+![Open Engineering Presentation](../assets/hero-banner.png)
 
 **From knowledge to narrative.  
 From narrative to composition.  
